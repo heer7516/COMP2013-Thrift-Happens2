@@ -20,13 +20,13 @@ const clothesItemSchema = new mongoose.Schema({
     fit:
     {
         type:String,
-        enum: ["men ","women","kids"],
+        enum: ["men","women","kids"],
         required:true
     },
     category:
     {
         type:String,
-        enum: ["t-Shirt","hoodie","shorts","shirt","pants"],     
+        enum: ["t-shirt","hoodie","shorts","shirt","pants"],     
         required:true
     },
     color:
